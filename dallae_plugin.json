@@ -1,0 +1,7 @@
+{
+  "name": "WinPin",
+  "version": "1.0.0.0",
+  "cmd": "WinPin.exe",
+  "description": "실행 중인 창 항상 위에 고정 + 투명도 조절",
+  "actions": ["run", "stop", "status"]
+}
